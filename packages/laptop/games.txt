@@ -1,2 +1,3 @@
 cataclysm-dda
+prismlauncher
 steam

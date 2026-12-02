@@ -1,0 +1,6 @@
+fcitx5-im
+fcitx5-mozc
+fcitx5-configtool
+adobe-source-han-sans-jp-fonts
+adobe-source-han-serif-jp-fonts
+noto-fonts-cjk

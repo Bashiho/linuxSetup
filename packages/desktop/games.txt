@@ -2,5 +2,6 @@ artix-games-launcher
 cataclysm-dda
 cockatrice
 lutris
+prismlauncher
 rpcs3
 steam
