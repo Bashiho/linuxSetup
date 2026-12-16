@@ -1,5 +1,9 @@
+gvfs
+gvfs-smb
 hyprland
 hyprpaper
 hyprshot
 sddm
+thunar
 waybar
+wlogout
